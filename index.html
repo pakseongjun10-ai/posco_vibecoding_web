@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>POSCO - 세상의 변화에 강철 같은 해답을 더합니다</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=IBM+Plex+Sans:wght@500;600&amp;family=Inter:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#737783",
+                        "background": "#f7fafb",
+                        "primary-container": "#004098",
+                        "inverse-surface": "#2d3132",
+                        "tertiary-fixed": "#dfe0ff",
+                        "on-surface-variant": "#434652",
+                        "deep-navy": "#002B66",
+                        "on-primary": "#ffffff",
+                        "text-muted": "#666666",
+                        "secondary-fixed-dim": "#3ee271",
+                        "surface-tint": "#2d5bb3",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary-fixed": "#000d5f",
+                        "surface-container": "#ebeeef",
+                        "on-secondary-container": "#007230",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#bbc3ff",
+                        "surface-container-high": "#e5e9ea",
+                        "on-background": "#181c1d",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "surface-container-low": "#f1f4f5",
+                        "on-tertiary-fixed-variant": "#1832c0",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#152fbe",
+                        "on-primary-fixed-variant": "#04429a",
+                        "on-secondary-fixed": "#002109",
+                        "inverse-primary": "#b0c6ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#e0e3e4",
+                        "inverse-on-surface": "#eef1f2",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#91b1ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e0e3e4",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#5efd88",
+                        "secondary": "#006e2e",
+                        "secondary-fixed": "#67ff8d",
+                        "on-surface": "#181c1d",
+                        "on-primary-fixed": "#001945",
+                        "on-secondary-fixed-variant": "#005321",
+                        "surface-dim": "#d7dadb",
+                        "eco-green-light": "#E6F9EF",
+                        "primary-fixed": "#d9e2ff",
+                        "on-secondary": "#ffffff",
+                        "text-main": "#111111",
+                        "surface-bright": "#f7fafb",
+                        "surface": "#f7fafb",
+                        "primary": "#002b6b",
+                        "tertiary": "#001a92",
+                        "on-tertiary-container": "#a2adff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["IBM Plex Sans"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-md": ["IBM Plex Sans"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .hero-gradient { background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.1) 100%); }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased overflow-x-hidden" style="word-break: keep-all; overflow-wrap: break-word; line-height: 1.625;">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant duration-300 ease-in-out dark:bg-inverse-surface/80 dark:border-outline">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto h-20">
+<a class="flex items-center gap-2" href="#">
+<img alt="POSCO Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLtz3LAkEGayrCpa_9udE_CLqlUqChzv3X4J5BWSx3keBpjCPm6YFyze_r_qnxY2AOaxUNszKjzPHJIAW2KPjovDxApKgLwoLKOWfaPYw_D4ZgUsBOhpTNrmpLb73-oRVAFKh4e-Sd2zHp9hTlzNeGUdY1GmGwtEgaRXqpWzHOkSUctWgX1X1TcFYq-vNLtKTRRPb5Q4udIZMPTjTC9IPmqII9De_i6uoln5CqKe4P24_eyCWACFdlKr6uQ"/>
+</a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Company</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Business</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Technology/R&amp;D</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Sustainability</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Newsroom</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Careers</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:block px-6 py-2 bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-primary-container transition-colors">Contact Us</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-[80vh] min-h-[600px] mt-20 flex items-center justify-center">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="A massive, high-tech eco-friendly steel plant at sunrise, showcasing pristine modern architecture, glowing blue and green lights indicating clean energy, with a clear sky and lush greenery surrounding the facility. Bright, optimistic, corporate modern style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD0zUVyLfra3R_Ulzc74jVcZl8wq_oYFJUAEtKkr5nDS1Z-SenWd--gw88UNG_vd3VXwbCvrV2c_7Nh0trrsSVd_hvGV5XFhlzTg6_gmr9cR89O9tqEi4rzOCUC-9wZHXVRdQX1vmOYfOoE4YKQyZ4mz7B5iUR8RJYVO5QwmcNmcVSNJnUSB1nE1pteVSTxqoNL76VHBQnQbNQ8_ykJ_Xg4CturRvcjMo1cYZ-kA_lRzx_d-41nYkqt')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col items-center gap-stack-lg">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-primary max-w-4xl drop-shadow-lg">세상의 변화에<br/>강철 같은 해답을 더합니다</h1>
+<p class="font-body-lg text-body-lg text-on-primary/90 max-w-2xl drop-shadow-md">철강을 넘어 친환경 미래소재로 도약하는 글로벌 기업, 포스코가 만들어가는 지속가능한 내일.</p>
+<a class="px-8 py-4 bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-primary-container transition-all border border-outline-variant/20 shadow-sm mt-stack-md" href="#">회사 소개 보기</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full">
+<!-- Business Highlights (Bento Grid Style) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-stack-lg text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-stack-sm">Core Business Areas</h2>
+<p class="font-body-lg text-body-lg text-text-muted">글로벌 산업을 선도하는 포스코의 3대 핵심 사업</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Steel Card -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-xl hover:shadow-lg transition-shadow duration-300 flex flex-col gap-stack-md group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 32px;">factory</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-background">철강 (Steel)</h3>
+<p class="font-body-md text-body-md text-text-muted flex-grow">자동차강판, 조선용 강재, 건설용 강재 등 세계 최고 수준의 품질을 자랑하는 프리미엄 철강 제품을 생산합니다.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 mt-auto hover:text-primary-container" href="#">
+                        자세히 보기 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</a>
+</div>
+<!-- Eco Materials Card -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-xl hover:shadow-lg transition-shadow duration-300 flex flex-col gap-stack-md group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center group-hover:bg-eco-green-light transition-colors">
+<span class="material-symbols-outlined text-secondary" style="font-size: 32px;">eco</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-background">친환경 미래소재</h3>
+<p class="font-body-md text-body-md text-text-muted flex-grow">이차전지 소재, 리튬·니켈 원료 사업, 수소 사업을 통해 친환경 모빌리티 시대의 핵심 소재를 공급합니다.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 mt-auto hover:text-primary-container" href="#">
+                        자세히 보기 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</a>
+</div>
+<!-- Infrastructure Card -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-xl hover:shadow-lg transition-shadow duration-300 flex flex-col gap-stack-md group">
+<div class="w-16 h-16 bg-surface-container-low rounded-full flex items-center justify-center group-hover:bg-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 32px;">public</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-background">글로벌 인프라</h3>
+<p class="font-body-md text-body-md text-text-muted flex-grow">해외 생산 및 판매 네트워크, 물류, 투자 사업을 아우르는 글로벌 인프라를 구축하여 시너지를 창출합니다.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 mt-auto hover:text-primary-container" href="#">
+                        자세히 보기 <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Sustainability (ESG) - Asymmetric Layout -->
+<section class="py-section-gap bg-surface-container-low relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-96 h-96 bg-eco-green-light rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center relative z-10">
+<div class="flex flex-col gap-stack-md order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Sustainability</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background">탄소중립을 향한<br/>책임 있는 발걸음</h2>
+<p class="font-body-lg text-body-lg text-text-muted">포스코는 2050 탄소중립 비전을 달성하기 위해 친환경 공정 기술 개발과 신재생 에너지 전환에 앞장서고 있습니다. 지속가능한 미래를 위한 우리의 다짐을 확인하세요.</p>
+<div class="mt-stack-md">
+<a class="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-on-secondary-container transition-colors shadow-sm" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">download</span>
+                            Download ESG Report
+                        </a>
+</div>
+</div>
+<div class="order-1 md:order-2 rounded-xl overflow-hidden h-[400px] border border-outline-variant/30 shadow-md">
+<img class="w-full h-full object-cover" data-alt="A beautiful, high-quality photograph of wind turbines and solar panels integrated near a modern, clean industrial facility, set against a bright blue sky. Corporate, eco-friendly, highly professional and optimistic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdDWCKaKpvdmECx2K16wsjZpe4nhrXwotuv337f6xqxsBR-mc97MFiPeP1dl-eZz5aps-eqCoQPTo4Icsl0-7mj5HorAVnjPClGoNuoToqnvqgQU3P0J0wPg3186xWQac3ONbDF6bWwFKYZvEG13LKZTf6sQ8_S3C8BPvOHI4SLQwYm4AY_9mwaHmGgqpSGO4wxu09LV8ccHO1vPoCoSiNW1iYFCBbVlANcpw5i6KJYNbvTs4xpKbR"/>
+</div>
+</div>
+</section>
+<!-- Newsroom Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-stack-sm">Newsroom</h2>
+<p class="font-body-lg text-body-lg text-text-muted">포스코의 최신 소식을 전해드립니다.</p>
+</div>
+<a class="hidden md:flex font-label-md text-label-md text-primary items-center gap-1 hover:underline" href="#">
+                    View All <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Highlight News (Spans 2 cols) -->
+<div class="md:col-span-2 group cursor-pointer">
+<div class="rounded-xl overflow-hidden h-[300px] mb-stack-sm border border-outline-variant/20 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Corporate executives signing a major international agreement in a sleek, modern, well-lit boardroom with large windows showing a cityscape. Professional, high-end corporate photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4wRJFatC-h7hWVnuDMkJ3qkjLbsb_uARsxTLmAzOkvuLBYf0cvBI4FCARKb0SdJgxEDpHC0rILFjDnyog1hgCgzpzWlg19hbYaEbE1q4q4aJ1w4W220DscuapkyKHi3II1s1YinU_e_f4N37w4HyJU_d1s-kTsd_MbDVJ6kSzUaXlpb9iirODeGEwvKQ5y27fa42BQ_MAmhqJwZEm3qYwM9NsO7qIsQGmayprHmenPf0Ytw4NEVL1"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 font-label-caps text-label-caps rounded-sm">Press Release</div>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-2">2024. 10. 25</p>
+<h3 class="font-headline-sm text-headline-sm text-on-background group-hover:text-primary transition-colors line-clamp-2">포스코, 글로벌 친환경 철강 패러다임<br/>선도 위한 대규모 투자 단행</h3>
+</div>
+<!-- Regular News 1 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="rounded-xl overflow-hidden h-[180px] mb-stack-sm border border-outline-variant/20 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of high-tech manufacturing equipment, sparks flying in a controlled, clean environment, symbolizing advanced research and development in materials science. Cool tones, sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo8LjMLAUq_xxo4ygmkAlZoRO09yuIV1tl5UJWmFysl0kzBGzZLHcReb2PSiXyyWRYiIzJzTjyFrOspI8T7tM_-2fhL-chLI221_drmIUEnxd2xaekANYxaDIuaZgA5grtXjAur5FoDqruYYzjPHCGCohyFXahMD4vTusoE1S-ZZtzCYeogwUVlfca1BJb9FwQxekGZ_2OqQpCgWf8CeNZxhQfjXqyKf6XwewOmIzE5__uj3FtKrYa"/>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-1 mt-2">2024. 10. 20</p>
+<h3 class="font-label-md text-label-md text-on-background font-bold group-hover:text-primary transition-colors line-clamp-2">차세대 이차전지 소재 개발 박차, R&amp;D 센터 확장 개소</h3>
+</div>
+<!-- Regular News 2 -->
+<div class="group cursor-pointer flex flex-col">
+<div class="rounded-xl overflow-hidden h-[180px] mb-stack-sm border border-outline-variant/20 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A diverse group of young professionals in smart casual attire, smiling and collaborating in a bright, modern open-plan office space. Warm, inviting corporate lifestyle photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpDVX_CBNaLxA2h6Kunsbycp9TcQMg7CnZeIweCXCslVm9-RceoSqpl5xjz6KkZn_pQHaPLeGJj6qV2XcvaQ5D2mK6vJo92dC-MjAlFE75NaCLRnxFZ3ntLaa3Nvx_HjXVLMjbClFfej7WOUj9eky4tMaByvpsMSc6WFqInjlg2-2B9gvAMNCaG1nZ4a_w27JAlo3yhCKTDqRkoRezsQ2e37tg9fV-R3MqdAaMUp7QxAiIewEpGSn1"/>
+</div>
+<p class="font-body-sm text-body-sm text-text-muted mb-1 mt-2">2024. 10. 15</p>
+<h3 class="font-label-md text-label-md text-on-background font-bold group-hover:text-primary transition-colors line-clamp-2">2024년 하반기 신입사원 공개채용 실시</h3>
+</div>
+</div>
+<a class="md:hidden mt-stack-md block text-center font-label-md text-label-md text-primary border border-primary py-3 rounded-DEFAULT" href="#">View All News</a>
+</section>
+<!-- Careers Banner -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="relative rounded-xl overflow-hidden min-h-[300px] flex items-center">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A wide angle shot looking up at a modern, glass corporate headquarters building reflecting a bright blue sky, symbolizing growth, future, and opportunity. Clean, high-contrast architectural style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIW4taijw3ClSPV-1TbNeNcwjynucd-YgRuT4dae6UxvJFQm-H5iA8k_X2Fk-K8OeHEAm1UYkAkgr06Fxl_D3Xz7ShW9qL4oYCkmP6gJVKMrTXC217BsSUk3Q1Z2gZESzpn4DcyRwU6CXeZkgs3X7hae6z6tFX-aNkYU04Ko62t9z_WmABYOW_LTwkKg_IQHRuGVYgDZl6kemlRG7GUh2QDMIY3lq6uUn-nC3i9GxIY98HeEPVn-AF')"></div>
+<div class="absolute inset-0 bg-deep-navy/80 mix-blend-multiply"></div>
+<div class="relative z-10 p-stack-lg md:p-margin-desktop flex flex-col md:flex-row items-start md:items-center justify-between w-full gap-stack-lg">
+<div class="max-w-xl text-on-primary">
+<h2 class="font-headline-lg text-headline-lg mb-stack-sm">미래를 함께할 인재를 기다립니다</h2>
+<p class="font-body-lg text-body-lg text-on-primary/80">포스코와 함께 한계를 넘어 새로운 가능성을 만들어갈 당신의 도전을 응원합니다.</p>
+</div>
+<a class="whitespace-nowrap px-8 py-4 bg-on-primary text-primary font-label-md text-label-md font-bold rounded-DEFAULT hover:bg-surface-container-low transition-colors shadow-lg" href="#">
+                        Join Us
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-inverse-surface dark:bg-on-background border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col gap-stack-sm md:col-span-1">
+<span class="font-headline-sm text-headline-sm font-bold text-surface-container-lowest">POSCO</span>
+<p class="font-body-sm text-body-sm text-outline-variant mt-2">© 2024 POSCO. All rights reserved.</p>
+</div>
+<div class="md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-sm items-center md:justify-end">
+<a class="font-body-sm text-body-sm text-outline-variant hover:text-on-primary transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-outline-variant hover:text-on-primary transition-opacity duration-200" href="#">Legal Notice</a>
+<a class="font-body-sm text-body-sm text-outline-variant hover:text-on-primary transition-opacity duration-200" href="#">Sitemap</a>
+<a class="font-body-sm text-body-sm text-outline-variant hover:text-on-primary transition-opacity duration-200" href="#">Ethics Management</a>
+</div>
+</div>
+</footer>
+</body></html>
